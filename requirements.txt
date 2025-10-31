@@ -1,0 +1,29 @@
+# FastAPI Framework
+fastapi
+uvicorn[standard]
+
+# MongoDB Async Driver
+motor
+pymongo
+
+# Authentication & Security
+passlib[bcrypt]
+python-jose[cryptography]
+bcrypt
+cryptography
+
+# Environment Variables
+python-dotenv
+
+# Data Validation
+pydantic[email]
+
+# Form Data Support
+python-multipart
+
+# Optional but recommended for production
+# ASGI Server with better performance
+gunicorn
+
+# For better async performance
+aiofiles
